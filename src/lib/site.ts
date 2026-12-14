@@ -92,7 +92,7 @@ export const sections = [
   { id: "why-code", label: "Why code", inNav: true },
   { id: "courses", label: "Courses", inNav: true },
   { id: "how-it-works", label: "How it works", inNav: true },
-  { id: "tutor", label: "Tutor", inNav: true },
+  // Hidden while at Build A Genius: { id: "tutor", label: "Tutor", inNav: true },
   { id: "faq", label: "FAQ", inNav: true },
   { id: "contact", label: "Contact", inNav: false },
 ] as const;

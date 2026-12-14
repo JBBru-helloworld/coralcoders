@@ -71,7 +71,7 @@ export function organizationSchema(): JsonLdNode {
         provider: ref(ids.organization),
       })),
     },
-    founder: ref(ids.person),
+    // Hidden while at Build A Genius: founder: ref(ids.person),
   };
 }
 
@@ -120,7 +120,7 @@ export function courseSchema(course: Course, content: CourseSchemaInput): JsonLd
       courseMode: "online",
       courseWorkload: "PT1H",
       inLanguage: "en",
-      instructor: ref(ids.person),
+      // Hidden while at Build A Genius: instructor: ref(ids.person),
     },
   };
 }
